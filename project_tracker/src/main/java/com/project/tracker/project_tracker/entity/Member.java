@@ -116,6 +116,7 @@ public class Member {
     }
 
     public void setTeamId(int teamId) {
+        System.out.println("Setting teamId to: " + teamId);
         this.teamId = teamId;
     }
 
